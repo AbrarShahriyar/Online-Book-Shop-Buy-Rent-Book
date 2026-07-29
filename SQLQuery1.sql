@@ -1,0 +1,1 @@
+﻿SELECT BookTitle,Price FROM Book WHERE BookID = 18
